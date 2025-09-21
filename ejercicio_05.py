@@ -1,0 +1,1 @@
+# Remueve el numero más grande de la lista 
